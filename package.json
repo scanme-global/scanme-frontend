@@ -1,0 +1,44 @@
+{
+  "name": "scan-me",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@heroui/react": "^2.8.7",
+    "axios": "^1.13.2",
+    "clsx": "^2.1.1",
+    "firebase": "^12.7.0",
+    "form-data": "^4.0.5",
+    "formik": "^2.4.9",
+    "motion": "^12.23.26",
+    "next": "16.0.10",
+    "next-intl": "^4.6.1",
+    "qrcode": "^1.5.4",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "react-phone-number-input": "^3.4.14",
+    "tailwind-merge": "^3.4.0",
+    "tailwind-scrollbar": "^4.0.2",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.10",
+    "prettier": "^3.3.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
